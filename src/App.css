@@ -1,0 +1,274 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f9f9ff;
+  color: #000;
+  min-height: 100vh;
+}
+
+a {
+  color: #000;
+  text-decoration: none;
+}
+
+.home {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.week-badge {
+  display: inline-block;
+  background-color: #eee;
+  color: #000;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.home-header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.home-header p {
+  color: #000;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.task-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 24px;
+  cursor: pointer;
+}
+
+
+.card-number {
+  font-size: 11px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+
+.card-title {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+  font-size: 13px;
+  color: #000;
+  margin-bottom: 8px;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #000;
+  line-height: 1.5;
+}
+
+
+.task-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 36px 20px;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.task-header {
+  margin-bottom: 30px;
+}
+
+.task-badge {
+  display: inline-block;
+  background-color: #eee;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+.task-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.task-header p {
+  color: #000;
+}
+
+.task-card-output {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.profile-card,
+.user-card-component,
+.product-item {
+  border-radius: 14px;
+  padding: 18px;
+  background-color: #f5f5ff;
+}
+
+.profile-card {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.profile-avatar,
+.user-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #ddd;
+}
+
+.profile-info h2,
+.user-info h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.profile-tag,
+.points-badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 16px;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  color: #000;
+}
+
+.tag-profession {
+  background-color: #eee;
+  color: #000;
+}
+
+.tag-hobby {
+  background-color: #eee;
+  color: #000;
+}
+
+.datetime-display,
+.greeting-section,
+.product-grid {
+  margin-top: 20px;
+}
+
+.datetime-display .time {
+  font-size: 42px;
+  color: #000;
+}
+
+.datetime-display .date {
+  color: #000;
+}
+
+.greeting-big {
+  font-size: 34px;
+  color: #000;
+}
+
+.greeting-controls {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.greeting-btn {
+  padding: 10px 18px;
+  border: 1px solid #000;
+  border-radius: 20px;
+  background-color: white;
+  color: #000;
+  cursor: pointer;
+}
+
+.news-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.news-table th,
+.news-table td {
+  padding: 10px;
+  border: 1px solid #eee;
+}
+
+.news-link {
+  color: #000;
+  text-decoration: none;
+}
+
+.user-card-output {
+  display: grid;
+  gap: 16px;
+}
+
+.user-info p,
+.product-price,
+.product-name {
+  color: #000;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 650px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
